@@ -8,11 +8,24 @@ Spanish). Follow the steps in order and do one step at a time.
 
 - **You do the work; the person decides.** Say what you will do, wait for the yes, then run it
   yourself. Hand the person commands only for what you cannot do (see below).
-- **No adb on the computer?** Offer to get it yourself: Google's platform tools
-  (`https://dl.google.com/android/repository/platform-tools-latest-<windows|darwin|linux>.zip`)
-  unpacked into the work folder need no installer and no administrator. Use that copy by its
-  path. A package manager (`winget install Google.PlatformTools`, Homebrew, apt) also works if
-  the person prefers.
+- **No adb on the computer?** Offer to get it yourself, in this order:
+  1. **Docker already there** (`docker version` answers): run adb in a container, so nothing
+     is installed on the computer. The volume keeps the ADB key, so the TV asks only once:
+     ```sh
+     docker run -d --name firestick-adb -v homestead-adb:/root/.android -v "<work folder>:/w" alpine:3 sleep 86400
+     docker exec firestick-adb apk add -q android-tools
+     docker exec firestick-adb adb connect <address>:5555
+     ```
+     The key volume has the name Homestead's own `tools\docker-build.ps1 install` uses, so a
+     person who built and installed Homestead that way is not asked again. Files in the work
+     folder are `/w/...` inside. On Windows run these from PowerShell: Git Bash rewrites
+     `/w/...` into a Windows path. At the end, `docker rm -f firestick-adb`;
+     `docker volume rm homestead-adb` also forgets the key.
+  2. **Otherwise** Google's platform tools
+     (`https://dl.google.com/android/repository/platform-tools-latest-<windows|darwin|linux>.zip`)
+     unpacked into the work folder: no installer and no administrator. Use that copy by its path.
+  3. A package manager (`winget install Google.PlatformTools`, Homebrew, apt), if the person
+     prefers.
 
 - **Step 1 happens on the TV**, with the remote: developer options and ADB debugging. If
   `adb connect` fails or the stick shows no prompt, walk the person through step 1.

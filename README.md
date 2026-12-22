@@ -53,8 +53,9 @@ does not apply to them (Settings → My Fire TV → About names the system).
 - A computer with Windows, macOS or Linux, for ADB (the stick's debugging connection). Most
   steps can also be done from the TV alone; the guide says when.
 - About an hour the first time.
-- Optional: [Docker Desktop](https://www.docker.com/products/docker-desktop/), only if you
-  want to build the apps yourself instead of installing the ready-made ones.
+- Optional: [Docker Desktop](https://www.docker.com/products/docker-desktop/), to build the
+  apps yourself instead of installing the ready-made ones. If you already have it, an AI
+  assistant can also run adb in it, so nothing is installed on the computer.
 
 ## The steps
 

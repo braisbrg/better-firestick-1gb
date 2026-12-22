@@ -57,8 +57,9 @@ Android, y esta guía no les sirve (el sistema aparece en Ajustes → Mi Fire TV
 - Un ordenador con Windows, macOS o Linux, para ADB (la conexión de depuración del stick). La
   mayoría de los pasos también se pueden hacer solo desde el televisor; la guía dice cuándo.
 - Una hora más o menos la primera vez.
-- Opcional: [Docker Desktop](https://www.docker.com/products/docker-desktop/), solo si quieres
-  compilar tú las aplicaciones en lugar de instalar las ya hechas.
+- Opcional: [Docker Desktop](https://www.docker.com/products/docker-desktop/), para compilar
+  tú las aplicaciones en lugar de instalar las ya hechas. Si ya lo tienes, un asistente de IA
+  también puede usar adb dentro de él, sin instalar nada en el ordenador.
 
 ## Los pasos
 
