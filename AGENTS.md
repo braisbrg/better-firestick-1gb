@@ -27,7 +27,8 @@ Spanish). Follow the steps in order and do one step at a time.
 - Anything that creates an account or accepts terms (`wgcf register --accept-tos`, Nuvio's
   account, P2P's notice): the person decides and does it, or tells you to.
 - Prompts on the TV (ADB key, VPN permission, install unknown apps): the person accepts them
-  with the remote. Never try to accept them yourself.
+  with the remote. Never try to accept them yourself. In the ADB and VPN prompts no button has
+  the focus at first: tell the person to press Down to reach OK.
 
 ## Never
 
@@ -45,6 +46,9 @@ Spanish). Follow the steps in order and do one step at a time.
 ## How to work with the stick
 
 - `adb connect <address>:5555`, then `adb devices` must show `device`.
+- **The connection drops often.** Run `adb connect` again before each command or batch. It
+  dropped when uninstalling WireGuard took the tunnel down, and right after private DNS and
+  other settings were changed; once the stick refused it for about 10 seconds, then took it.
 - **Keys, not taps.** `adb shell input tap` puts apps into touch mode, and then the browser's
   bar opens without focus and the next OK can close it. Use `adb shell input keyevent`
   (`DPAD_UP`, `DPAD_CENTER`, `BACK`, `HOME`…).
@@ -61,7 +65,11 @@ Spanish). Follow the steps in order and do one step at a time.
 
 ## Checks after each step
 
-- Step 2: Home brings Homestead (screenshot after `input keyevent HOME`).
+- Step 2: Home brings Homestead (screenshot after `input keyevent HOME`). If it does not:
+  `adb shell settings get secure enabled_accessibility_services` must name Homestead's
+  service, and `adb logcat -s Homestead` shows `Home pressed` for each press. Homestead pauses
+  the Home button while one of its setup screens or a system prompt is open. More in the
+  *AI assistants* section of [Homestead's README](https://github.com/braisbrg/Homestead#ai-assistants).
 - Step 3: `adb shell pm list packages -d` lists what is off; every one should be an entry the
   person chose on the Debloat page.
 - Step 4: with WARP on, `adb shell ip addr show tun0` exists, and
