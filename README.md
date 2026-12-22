@@ -82,9 +82,11 @@ and paste this, with your stick's address:
 
 ```text
 Help me set up my Fire TV Stick with the guide at https://github.com/braisbrg/better-firestick-1gb.
-Read its README.md, AGENTS.md and every page in docs/ before doing anything, and follow AGENTS.md.
+Clone it or read its raw files: README.md, AGENTS.md and every page in docs/ (not docs/es/),
+all of them before doing anything, and follow AGENTS.md.
 My stick's IP address is: <stick address>
-Optional steps I want: <TV channels for Spain / Galician weather / none>
+Parts I want: <all / or a list: Homestead, Amazon's extras off, WARP, Nuvio,
+TV channels (Spain), weather (anywhere, or Galicia)>
 If adb is not installed on this computer, tell me how to install it first.
 Go one step at a time. Before each change, tell me what you will do and wait for my yes.
 Tell me when I have to accept something on the TV with the remote.

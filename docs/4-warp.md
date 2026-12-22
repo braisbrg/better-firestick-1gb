@@ -73,8 +73,8 @@ After that, Homestead → Settings → **Cloudflare WARP** turns it on and off.
 
 ## Check it
 
-In a browser on the stick, open `https://www.cloudflare.com/cdn-cgi/trace`: the line
-`warp=on` means traffic goes through WARP.
+In a browser on the stick (Amazon's Silk is there unless you switched it off in step 3), open
+`https://www.cloudflare.com/cdn-cgi/trace`: the line `warp=on` means traffic goes through WARP.
 
 ## How it behaves
 

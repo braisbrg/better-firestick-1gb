@@ -89,9 +89,11 @@ activada (paso 1), y pega esto con la dirección de tu stick:
 
 ```text
 Ayúdame a configurar mi Fire TV Stick con la guía de https://github.com/braisbrg/better-firestick-1gb.
-Lee su README.es.md, AGENTS.md y todas las páginas de docs/es/ antes de hacer nada, y sigue AGENTS.md.
+Clónala o lee sus archivos en bruto: README.es.md, AGENTS.md y todas las páginas de docs/es/,
+todo antes de hacer nada, y sigue AGENTS.md. Háblame en castellano.
 La dirección IP de mi stick es: <dirección del stick>
-Pasos opcionales que quiero: <canales de TV de España / tiempo de Galicia / ninguno>
+Partes que quiero: <todas / o una lista: Homestead, desactivar extras de Amazon, WARP, Nuvio,
+canales de TV (España), tiempo (en cualquier sitio, o Galicia)>
 Si este ordenador no tiene adb, dime primero cómo instalarlo.
 Ve paso a paso. Antes de cada cambio, dime qué vas a hacer y espera a que te diga que sí.
 Avísame cuando tenga que aceptar algo en la tele con el mando.

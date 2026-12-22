@@ -1,8 +1,21 @@
 # Instructions for AI assistants
 
 You are helping someone set up a Fire TV Stick with this guide, over ADB, from their computer.
-Read [README.md](README.md) and the step pages in `docs/` first. Follow the steps in order and
-do one step at a time.
+Read [README.md](README.md) and the step pages in `docs/` first (`docs/es/` is the same in
+Spanish). Follow the steps in order and do one step at a time.
+
+## Before you start
+
+- **Step 1 happens on the TV**, with the remote: developer options and ADB debugging. If
+  `adb connect` fails or the stick shows no prompt, walk the person through step 1.
+- **Ask which parts they want.** Steps 2 and 3 are the base. WARP (step 4) is for where a
+  provider blocks Cloudflare; Nuvio, channels and weather are each optional.
+- **Step 5 is not published yet.** Say so, and offer what the page offers until then (TV Bro
+  or Silk), with its caveats: TV Bro's 3.2.1 release was not tried.
+- **Downloads** only from the pages the guide links: Homestead's releases, WireGuard's site,
+  wgcf's and Nuvio's releases. Check the SHA-256 where the release page gives one. Keep them
+  in one folder on the computer and tell the person where, since the WARP files must stay
+  private.
 
 ## Ask first, every time
 
@@ -19,7 +32,12 @@ do one step at a time.
 ## Never
 
 - Print, paste, commit or upload a WARP profile, `wgcf-account.toml`, a signing key, an add-on
-  address with settings in it, or the person's account details.
+  address with settings in it, or the person's account details. Do not open those files to
+  read them either: only rename, push and delete them.
+- Switch Amazon's packages off yourself with `pm disable-user`. Do it in Homestead's Debloat
+  page (by keys, or the person with the remote): Homestead remembers what it switched off,
+  and only that is covered by **Re-apply after reboot** and **Undo**.
+- Switch ADB debugging off at the end: Homestead needs it after every restart.
 - Leave a stick with *Install unknown apps* allowed for an app that does not need it, or with
   files you pushed to `/sdcard` or `/data/local/tmp`.
 - State that something works without having seen it: say what you checked and how.
@@ -44,10 +62,15 @@ do one step at a time.
 ## Checks after each step
 
 - Step 2: Home brings Homestead (screenshot after `input keyevent HOME`).
-- Step 3: `adb shell pm list packages -d` lists what is off; compare with the Debloat page.
+- Step 3: `adb shell pm list packages -d` lists what is off; every one should be an entry the
+  person chose on the Debloat page.
 - Step 4: with WARP on, `adb shell ip addr show tun0` exists, and
-  `https://www.cloudflare.com/cdn-cgi/trace` says `warp=on` in a browser on the stick.
-- Step 6: Nuvio's settings as in the page; a cold start goes into the chosen profile.
+  `https://www.cloudflare.com/cdn-cgi/trace` says `warp=on` in a browser on the stick. Silk is
+  there unless it was switched off in step 3:
+  `adb shell am start -a android.intent.action.VIEW -d https://www.cloudflare.com/cdn-cgi/trace`,
+  then a screenshot.
+- Step 6: Nuvio's settings as in the page; a cold start goes into the chosen profile. Nuvio's
+  screens are set by keys and screenshots, or by the person while you read the page out.
 
 Then remove anything you pushed, take back permissions you granted for the step, and leave the
 stick on Homestead's home screen.

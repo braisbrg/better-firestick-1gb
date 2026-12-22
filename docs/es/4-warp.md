@@ -77,7 +77,8 @@ Después de eso, Homestead → Ajustes → **WARP de Cloudflare** lo activa y de
 
 ## Compruébalo
 
-En un navegador del stick, abre `https://www.cloudflare.com/cdn-cgi/trace`: la línea `warp=on`
+En un navegador del stick (Silk, el de Amazon, está salvo que lo desactivaras en el paso 3), abre
+`https://www.cloudflare.com/cdn-cgi/trace`: la línea `warp=on`
 significa que el tráfico pasa por WARP.
 
 ## Cómo se comporta
