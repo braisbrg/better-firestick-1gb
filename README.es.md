@@ -99,7 +99,8 @@ todo antes de hacer nada, y sigue AGENTS.md. Háblame en castellano.
 La dirección IP de mi stick es: <dirección del stick>
 Partes que quiero: <todas / o una lista: Homestead, desactivar extras de Amazon, WARP, Nuvio,
 canales de TV (España), tiempo (en cualquier sitio, o Galicia)>
-Si este ordenador no tiene adb, dime primero cómo instalarlo.
+Si este ordenador no tiene adb, dime cómo lo vas a conseguir y hazlo tú cuando te diga que sí.
+Ejecuta tú los comandos; pásamelos solo si no llegas al stick.
 Ve paso a paso. Antes de cada cambio, dime qué vas a hacer y espera a que te diga que sí.
 Avísame cuando tenga que aceptar algo en la tele con el mando.
 Al final, dime qué has comprobado y qué me queda por hacer a mí.

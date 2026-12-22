@@ -6,6 +6,14 @@ Spanish). Follow the steps in order and do one step at a time.
 
 ## Before you start
 
+- **You do the work; the person decides.** Say what you will do, wait for the yes, then run it
+  yourself. Hand the person commands only for what you cannot do (see below).
+- **No adb on the computer?** Offer to get it yourself: Google's platform tools
+  (`https://dl.google.com/android/repository/platform-tools-latest-<windows|darwin|linux>.zip`)
+  unpacked into the work folder need no installer and no administrator. Use that copy by its
+  path. A package manager (`winget install Google.PlatformTools`, Homebrew, apt) also works if
+  the person prefers.
+
 - **Step 1 happens on the TV**, with the remote: developer options and ADB debugging. If
   `adb connect` fails or the stick shows no prompt, walk the person through step 1.
 - **Ask which parts they want.** Steps 2 and 3 are the base. WARP (step 4) is for where a

@@ -92,7 +92,8 @@ all of them before doing anything, and follow AGENTS.md.
 My stick's IP address is: <stick address>
 Parts I want: <all / or a list: Homestead, Amazon's extras off, WARP, Nuvio,
 TV channels (Spain), weather (anywhere, or Galicia)>
-If adb is not installed on this computer, tell me how to install it first.
+If this computer has no adb, tell me how you will get it, and do it yourself once I say yes.
+Run the commands yourself; give them to me only if you cannot reach the stick.
 Go one step at a time. Before each change, tell me what you will do and wait for my yes.
 Tell me when I have to accept something on the TV with the remote.
 At the end, tell me what you checked and what is left for me to do.
