@@ -1,0 +1,8 @@
+.claude/
+.agents/
+.antigravity/
+*.conf
+wgcf-account.toml
+*.apk
+*.jks
+*.keystore
