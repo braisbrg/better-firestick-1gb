@@ -23,9 +23,11 @@ profile's catalog order and hidden rows.
 
 ## Settings for a 1 GB stick
 
-Choose the **Advanced** experience to see all of them.
+Choose the **Advanced** experience to see all of them. P2P and Advanced apply to the whole
+device. Layout and Appearance belong to each profile: set them in every profile (in a test,
+Ambient Mode switched off in one profile was still on in the other).
 
-**P2P Streaming** (whole device):
+**Playback → P2P Streaming** (whole device):
 - Profile **Soft**.
 - Cache **No persistent cache**. The default is a 2 GB cache on disk, and our sticks had about
   1.6 GB free.
@@ -47,9 +49,11 @@ Choose the **Advanced** experience to see all of them.
   | Only the fullscreen hero | 70 % | 23 ms |
   | Our choice (TMDB on the modern home only) | 59 % | 18 ms |
 - **Hide Unreleased Content** on.
-- **Ambient Mode** off.
 
-**TMDB Enrichment** on, and **Enable on Modern Home**. Audio in the **Original language** needs it.
+**Appearance** (per profile): **Ambient Mode** off. It is Nuvio's own screensaver, which fills
+the screen with artwork after a while without the remote.
+
+**Integrations → TMDB Enrichment** on, and **Enable on Modern Home**. Audio in the **Original language** needs it.
 
 **Audio and subtitles**: preferred audio Original language; subtitles follow the system
 language.

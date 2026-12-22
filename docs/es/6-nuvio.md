@@ -25,9 +25,11 @@ principal.
 
 ## Ajustes para un stick de 1 GB
 
-Elige la experiencia **Avanzado** para verlos todos.
+Elige la experiencia **Avanzado** para verlos todos. P2P y Avanzado valen para todo el
+dispositivo. Diseño y Apariencia son de cada perfil: ponlos en todos los perfiles (en una
+prueba, el modo ambiente apagado en un perfil seguía encendido en el otro).
 
-**Fuentes P2P** (todo el dispositivo):
+**Reproducción → Fuentes P2P** (todo el dispositivo):
 - Perfil **Suave**.
 - Caché **Sin caché persistente**. Por defecto es una caché de 2 GB en disco, y nuestros sticks
   tenían unos 1,6 GB libres.
@@ -51,9 +53,11 @@ Elige la experiencia **Avanzado** para verlos todos.
   | Solo el fondo destacado a pantalla completa | 70 % | 23 ms |
   | Nuestra elección (TMDB solo en el inicio moderno) | 59 % | 18 ms |
 - **Ocultar contenido no estrenado** activado.
-- **Modo ambiente** desactivado.
 
-**Enriquecimiento de TMDB** activado, y **Habilitar en inicio moderno**. El audio en **Idioma
+**Apariencia** (por perfil): **Modo ambiente** desactivado. Es el salvapantallas propio de
+Nuvio, que llena la pantalla de carátulas tras un rato sin tocar el mando.
+
+**Integraciones → Enriquecimiento de TMDB** activado, y **Habilitar en inicio moderno**. El audio en **Idioma
 original** lo necesita.
 
 **Audio y subtítulos**: audio preferido Idioma original; los subtítulos siguen el idioma del

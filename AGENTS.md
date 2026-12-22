@@ -116,7 +116,10 @@ Spanish). Follow the steps in order and do one step at a time.
   `adb shell am start -a android.intent.action.VIEW -d https://www.cloudflare.com/cdn-cgi/trace`,
   then a screenshot.
 - Step 6: Nuvio's settings as in the page; a cold start goes into the chosen profile. Nuvio's
-  screens are set by keys and screenshots, or by the person while you read the page out.
+  screens are set by keys and screenshots, or by the person while you read the page out. The
+  page names the section of each setting: go straight there instead of walking every menu,
+  and send a short run of moves before each screenshot rather than one key per look. Set
+  Layout and Appearance in every profile.
 
 Then remove anything you pushed, take back permissions you granted for the step, and leave the
 stick on Homestead's home screen.
