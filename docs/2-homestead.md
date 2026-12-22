@@ -63,11 +63,14 @@ None of this is required; it is what has worked for us on two sticks.
 - **Design: Dock**, with **5 tiles** in the dock (Settings → Home screen → Design, Tiles in
   the dock). On a 1 GB stick the first screen then holds the apps you use most.
 - **Live TV first**: the channel guide is the first tile (step 7).
-- **TV Health → Apply all of the above**: animation speed, ad tracking and the screensaver set with one press.
+- **TV Health → Apply all of the above**: animation speed, trailer autoplay, ad tracking and
+  usage data set with one press. It does not change the screensaver.
 - **Re-apply after reboot: on** (the default). Some Amazon packages switch themselves back on
   at a restart; Homestead switches them off again about a minute later. It needs ADB debugging
   left on.
-- **Clock screensaver**, with the weather under the clock (step 8).
+- **Clock screensaver**: TV Health → Screensaver → **In use** → **Homestead clock**, with the
+  weather under the clock (step 8). Debloat's safe list switches Amazon's screensaver off, so
+  without this the TV has none that works.
 - **No PIN.** Homestead can lock an app with a PIN; it is a courtesy lock, not parental
   control, and we did not want anyone locked out.
 

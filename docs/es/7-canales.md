@@ -23,9 +23,10 @@ mostrar los canales en directo que las aplicaciones instaladas publican en ella.
 - **RTVE Play** (Appstore) publica La 1, La 2 y el resto en uno de nuestros sticks; en el otro,
   la guía solo ofrece añadirla, y eso abre la aplicación en un aviso de «nueva versión». No
   averiguamos por qué.
-- Las horas de los programas de RTVE en la guía iban 5 horas adelantadas cuando las comparamos
-  con una programación de televisión; las de Atresplayer coincidían. Está en los datos de RTVE
-  Play, no es algo que se arregle aquí.
+- Las horas de los programas de RTVE en la guía fueron una vez 5 horas adelantadas cuando las
+  comparamos con una programación de televisión; las de Atresplayer coincidían. En una prueba
+  posterior (22 de diciembre de 2026) las de RTVE también coincidían. Si no cuadran, está en los
+  datos de RTVE Play, no es algo que se arregle aquí.
 - Con el televisor apagado, el stick no ve señal HDMI y el reproductor de Amazon para el canal:
   las capturas de pantalla hechas así salen en negro. Pruébalo con el televisor encendido.
 

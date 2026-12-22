@@ -91,8 +91,8 @@ Por defecto es una caché de 2 GB en disco, y nuestros sticks tenían unos 1,6 G
 Con el televisor apagado, el stick no ve señal HDMI y el reproductor de Amazon para el canal.
 Haz la prueba con el televisor encendido.
 
-**Las horas de los programas de RTVE van 5 horas adelantadas.**
-Está en los propios datos de RTVE Play; las horas de Atresplayer coincidían.
+**Las horas de los programas de RTVE fueron 5 horas adelantadas, una vez.**
+Está en los propios datos de RTVE Play; las horas de Atresplayer coincidían. En una prueba posterior también coincidían.
 
 **RTVE Play no llega a ser una fuente en la guía** en uno de nuestros sticks: al añadirla solo
 abre la aplicación en un aviso de «nueva versión». Abrir la aplicación, reiniciar la guía y

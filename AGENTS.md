@@ -33,6 +33,9 @@ Spanish). Follow the steps in order and do one step at a time.
   provider blocks Cloudflare; Nuvio, channels and weather are each optional.
 - **AdGuard DNS** (end of step 4) is part of the default plan, also for someone who skips
   WARP: propose it with the others and leave it out only if the person says no.
+- **Step 2's "What we chose"** (Dock with 5 tiles, Live TV first, TV Health → Apply all, the
+  clock screensaver) is part of the default plan: propose it, and leave out what the person
+  declines.
 - **Step 5 is not published yet.** Say so, and offer what the page offers until then (TV Bro
   or Silk), with its caveats: TV Bro's 3.2.1 release was not tried.
 - **Downloads** only from the pages the guide links: Homestead's releases, WireGuard's site,
@@ -120,6 +123,9 @@ Spanish). Follow the steps in order and do one step at a time.
   page names the section of each setting: go straight there instead of walking every menu,
   and send a short run of moves before each screenshot rather than one key per look. Set
   Layout and Appearance in every profile.
+
+Your screenshots can show the person's account (Nuvio's showed an email): keep them in the work
+folder, never share them, and offer to delete them at the end.
 
 Then remove anything you pushed, take back permissions you granted for the step, and leave the
 stick on Homestead's home screen.

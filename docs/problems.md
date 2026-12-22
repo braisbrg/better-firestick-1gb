@@ -88,8 +88,8 @@ persistent cache*.
 With the TV off the stick sees no HDMI signal and Amazon's player stops the channel. Test with
 the TV on.
 
-**RTVE's programme times are 5 hours early.**
-That is in RTVE Play's own data; Atresplayer's times matched.
+**RTVE's programme times were 5 hours early, once.**
+That is in RTVE Play's own data; Atresplayer's times matched. In a later test they matched too.
 
 **RTVE Play does not become a source in the guide** on one of our sticks: adding it only opens
 the app on a "new version" banner. Opening the app, restarting the guide and restarting the

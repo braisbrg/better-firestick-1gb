@@ -66,12 +66,15 @@ Nada de esto es obligatorio; es lo que nos ha funcionado en dos sticks.
   Mosaicos en el dock). En un stick de 1 GB, la primera pantalla tiene así las aplicaciones que
   más usas.
 - **TV en directo primero**: la guía de canales es el primer mosaico (paso 7).
-- **Estado del televisor → Aplicar todo lo anterior**: la velocidad de las animaciones, el
-  seguimiento publicitario y el salvapantallas, ajustados con una sola pulsación.
+- **Estado del televisor → Aplicar todo lo anterior**: la velocidad de las animaciones, la
+  reproducción automática de avances, el seguimiento publicitario y los datos de uso, con una
+  sola pulsación. No cambia el salvapantallas.
 - **Volver a aplicar tras reiniciar: activado** (por defecto). Algunos paquetes de Amazon se
   vuelven a activar solos al reiniciar; Homestead los desactiva otra vez alrededor de un minuto
   después. Necesita que la depuración ADB siga activada.
-- **Salvapantallas de reloj**, con el tiempo debajo del reloj (paso 8).
+- **Salvapantallas de reloj**: Estado del televisor → Salvapantallas → **En uso** → **Reloj
+  Homestead**, con el tiempo debajo del reloj (paso 8). La lista segura de Apps innecesarias
+  desactiva el salvapantallas de Amazon, así que sin esto la tele se queda sin uno que funcione.
 - **Sin PIN.** Homestead puede bloquear una aplicación con un PIN; es un bloqueo de cortesía, no
   un control parental, y no queríamos que nadie se quedara fuera.
 

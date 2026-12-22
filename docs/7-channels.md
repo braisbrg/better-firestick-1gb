@@ -22,8 +22,9 @@ that installed apps publish to it. Homestead's **Live TV** tile opens that guide
 - **RTVE Play** (Appstore) publishes La 1, La 2 and the rest on one of our sticks; on the other
   the guide only offers to add it, and that opens the app on a "new version"
   banner. We did not find why.
-- RTVE's programme times in the guide came 5 hours early when we compared them with a TV
-  listing; Atresplayer's matched. That is in RTVE Play's data, not something to fix here.
+- RTVE's programme times in the guide once came 5 hours early when we compared them with a TV
+  listing; Atresplayer's matched. In a later test (22 December 2026) RTVE's matched too. If
+  they are off, that is in RTVE Play's data, not something to fix here.
 - With the TV off the stick sees no HDMI signal and Amazon's player stops the channel:
   screenshots taken that way are black. Try it with the TV on.
 
