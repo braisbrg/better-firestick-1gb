@@ -61,7 +61,8 @@ only in its phone screen, which the TV screen does not open:
 adb shell am start -n com.wireguard.android/.activity.MainActivity
 ```
 
-There: Settings, then **Allow remote control apps** (on our stick, among the advanced settings).
+There: the three-dot button at the top right (the remote's Menu key opens nothing), Settings,
+then **Allow remote control apps** (on our stick, among the advanced settings).
 
 ## 5. The first start, by hand
 
@@ -69,7 +70,9 @@ Turn the `WARP` tunnel on **once in WireGuard itself** and accept Android's VPN 
 Down to reach OK). Android refuses that prompt to an app in the background, so Homestead's
 switch alone could not bring the tunnel up the first time on our stick.
 
-After that, Homestead → Settings → **Cloudflare WARP** turns it on and off.
+After that, Homestead → Settings → **Cloudflare WARP** turns it on and off. The first time you
+switch it on, the TV asks whether to allow Homestead to control WireGuard tunnels: allow it.
+Without that permission the switch cannot do anything.
 
 ## Check it
 

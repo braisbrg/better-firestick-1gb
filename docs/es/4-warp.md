@@ -63,8 +63,8 @@ pantalla de televisor no abre:
 adb shell am start -n com.wireguard.android/.activity.MainActivity
 ```
 
-Allí: Settings y después **Allow remote control apps** (en nuestro stick, entre los ajustes
-avanzados).
+Allí: el botón de los tres puntos de arriba a la derecha (la tecla Menú del mando no abre nada),
+Settings y después **Allow remote control apps** (en nuestro stick, entre los ajustes avanzados).
 
 ## 5. El primer arranque, a mano
 
@@ -73,7 +73,9 @@ Activa el túnel `WARP` **una vez en el propio WireGuard** y acepta el aviso de 
 que el interruptor de Homestead por sí solo no pudo levantar el túnel la primera vez en nuestro
 stick.
 
-Después de eso, Homestead → Ajustes → **WARP de Cloudflare** lo activa y desactiva.
+Después de eso, Homestead → Ajustes → **WARP de Cloudflare** lo activa y desactiva. La primera
+vez que lo enciendes, la tele pregunta si permites a Homestead controlar los túneles de
+WireGuard: permítelo. Sin ese permiso el interruptor no puede hacer nada.
 
 ## Compruébalo
 

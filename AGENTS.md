@@ -47,9 +47,12 @@ Spanish). Follow the steps in order and do one step at a time.
   restarting the stick: say what you will do and wait for a yes.
 - Anything that creates an account or accepts terms (`wgcf register --accept-tos`, Nuvio's
   account, P2P's notice): the person decides and does it, or tells you to.
-- Prompts on the TV (ADB key, VPN permission, install unknown apps): the person accepts them
-  with the remote. Never try to accept them yourself. In the ADB and VPN prompts no button has
-  the focus at first: tell the person to press Down to reach OK.
+- Prompts on the TV (ADB key, VPN permission, install unknown apps, Homestead controlling
+  WireGuard's tunnels the first time WARP is switched on): the person accepts them with the
+  remote. Never try to accept them yourself. In the ADB and VPN prompts no button has the focus
+  at first: tell the person to press Down to reach OK. The WireGuard one opens with Allow
+  already focused, so one stray OK accepts it: **never send several OKs in a row**; take a
+  screenshot before each OK that may open a prompt.
 
 ## Never
 
