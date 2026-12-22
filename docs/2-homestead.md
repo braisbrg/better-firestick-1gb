@@ -7,12 +7,16 @@ and inputs, no advertising rows, no trailers. It also takes the Home button, whi
 does not normally allow. We use [our copy](https://github.com/braisbrg/Homestead), which adds
 what this guide needs:
 
-- the **WARP switch** of step 4;
-- a **sleep timer** and a **clock screensaver**;
+- the **WARP switch** of step 4, which also asks WireGuard to bring the tunnel back if it finds
+  it down while switched on;
+- a **sleep timer** in the top bar (15 to 120 minutes, with a message a minute before) and a
+  **clock screensaver** over the home screen's own background;
 - **Free up memory** and **Free up space** in TV Health;
 - more Amazon packages in Debloat (step 3), each one checked;
 - a **Send** button for the browser of step 5;
-- weather and warnings for Galician towns (step 8).
+- weather and warnings for Galician towns (step 8);
+- a note once a month when a new official Homestead is out, instead of the daily update prompt
+  (this copy cannot install the official releases over itself).
 
 If you need none of that, the official Homestead is fine and has its own releases.
 

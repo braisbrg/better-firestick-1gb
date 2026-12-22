@@ -39,10 +39,10 @@ responding". Some findings changed the list:
 
 ## A note on restarts
 
-After a restart the stick may show a screen saying the remote could not be detected (in
-Spanish, *No se ha podido detectar el mando*). On ours it came after each of the three
-restarts we watched, in which nobody touched the remote, whether these packages were on or off
-at the restart. OK closed it and the remote worked as before.
+After a restart the stick may show a screen saying the remote could not be detected. On ours
+it came after each of the three restarts we watched, in which nobody touched the remote,
+whether these packages were on or off at the restart. OK closed it and the remote worked as
+before.
 
 ## Undo
 

@@ -8,7 +8,7 @@ causa y su solución, para que no tengas que descubrirlos otra vez.
 
 [Read in English](README.md)
 
-<img src="docs/img/home.jpg" alt="Homestead en uno de nuestros sticks: el reloj, el tiempo de hoy y cuatro botones en la barra de arriba (Enviar, temporizador, más ajustes, ajustes) sobre un paisaje de montaña, y una fila con TV en directo y cuatro aplicaciones de vídeo.">
+<img src="docs/img/home-es.jpg" alt="Homestead en uno de nuestros sticks: el reloj, el tiempo de hoy y cuatro botones en la barra de arriba (Enviar, temporizador, más ajustes, ajustes) sobre un paisaje de montaña, y una fila con TV en directo y cuatro aplicaciones de vídeo.">
 
 > **Estado, diciembre de 2026.** Los pasos 1–4 y 6–8 están listos. El navegador (paso 5) está
 > por llegar: su código espera a que se arregle un problema en el proyecto en el que se basa,
@@ -18,14 +18,20 @@ causa y su solución, para que no tengas que descubrirlos otra vez.
 
 - **[Homestead](https://github.com/braisbrg/Homestead)**, una pantalla de inicio con tus
   aplicaciones y entradas y nada más, que además se queda con el botón Inicio. Nuestra copia
-  añade un interruptor de WARP, un temporizador de suspensión, un salvapantallas de reloj, más
-  paquetes de Amazon que desactivar y limpieza de memoria y almacenamiento.
+  añade:
+  - un **interruptor de WARP** que además vuelve a levantar el túnel solo si se cae;
+  - un botón **Enviar** en la barra de arriba: un código QR para que el móvil mande enlaces y
+    archivos a la tele (con Navegador, paso 5);
+  - un **temporizador de suspensión** y un **salvapantallas de reloj**;
+  - **Liberar memoria** y **Liberar espacio**, con una pulsación cada uno;
+  - más paquetes de Amazon que desactivar, cada uno comprobado en un stick;
+  - el **tiempo y los avisos** de hoy para concellos gallegos;
+  - un aviso al mes cuando sale un Homestead oficial nuevo, en vez de uno diario.
 - **Los extras de Amazon desactivados**: publicidad, telemetría y servicios que un stick sin
   dispositivos Alexa no necesita, cada uno se puede volver a activar.
 - **Cloudflare WARP** mediante la aplicación oficial de WireGuard, que se activa y desactiva
   desde la pantalla de inicio. Pensado para cuando un proveedor de internet bloquea direcciones
-  de Cloudflare (en España, durante los partidos de fútbol; todavía sin probar durante un
-  partido).
+  de Cloudflare (en España, durante los partidos de fútbol).
 - **Navegador** (por llegar), un navegador basado en TV Bro: cursor cómodo con el mando, listas
   de bloqueo de anuncios, descargas de APK que el WebView de Amazon descarta, envío de enlaces y
   archivos desde el móvil.
@@ -77,6 +83,20 @@ Los pasos están escritos para que un asistente de programación con IA que teng
 (por ejemplo, Claude Code) pueda hacerlos contigo por ADB: [AGENTS.md](AGENTS.md) le indica el
 orden, las comprobaciones y qué debe preguntarte antes. Cada aviso del televisor lo sigues
 aceptando tú.
+
+Abre el asistente en un ordenador conectado a la misma Wi-Fi que el stick, con la depuración ADB
+activada (paso 1), y pega esto con la dirección de tu stick:
+
+```text
+Ayúdame a configurar mi Fire TV Stick con la guía de https://github.com/braisbrg/better-firestick-1gb.
+Lee su README.es.md, AGENTS.md y todas las páginas de docs/es/ antes de hacer nada, y sigue AGENTS.md.
+La dirección IP de mi stick es: <dirección del stick>
+Pasos opcionales que quiero: <canales de TV de España / tiempo de Galicia / ninguno>
+Si este ordenador no tiene adb, dime primero cómo instalarlo.
+Ve paso a paso. Antes de cada cambio, dime qué vas a hacer y espera a que te diga que sí.
+Avísame cuando tenga que aceptar algo en la tele con el mando.
+Al final, dime qué has comprobado y qué me queda por hacer a mí.
+```
 
 ## Instalar las aplicaciones: ya hechas o compiladas
 

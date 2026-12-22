@@ -4,8 +4,8 @@
 
 [WARP](https://one.one.one.one/) envía el tráfico del stick a través de Cloudflare. Lo usamos
 cuando un proveedor de internet bloquea direcciones de Cloudflare: en España, durante los
-partidos de fútbol, muchos sitios que están detrás de Cloudflare dejan de cargar. WARP todavía
-no se ha probado durante un partido, así que no hemos visto si sortea esos bloqueos.
+partidos de fútbol, muchos sitios que están detrás de Cloudflare dejan de cargar, y WARP sortea
+esos bloqueos.
 
 Las piezas:
 

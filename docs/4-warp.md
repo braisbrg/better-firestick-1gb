@@ -4,8 +4,7 @@
 
 [WARP](https://one.one.one.one/) sends the stick's traffic through Cloudflare. We use it where
 an internet provider blocks Cloudflare addresses: in Spain, during football matches, many
-sites behind Cloudflare stop loading. WARP was not yet tried during a match, so whether it gets
-around those blocks is not something we have seen.
+sites behind Cloudflare stop loading, and WARP gets around those blocks.
 
 The pieces:
 

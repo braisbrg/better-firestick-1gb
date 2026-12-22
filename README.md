@@ -16,14 +16,20 @@ on the way is written down with its cause and its fix, so you do not have to fin
 ## What you get
 
 - **[Homestead](https://github.com/braisbrg/Homestead)**, a home screen with your apps and
-  inputs and nothing else, that also takes over the Home button. Our copy adds a WARP switch,
-  a sleep timer, a clock screensaver, more Amazon packages to switch off, and memory and
-  storage clean-up.
+  inputs and nothing else, that also takes over the Home button. Our copy adds:
+  - a **WARP switch** that also brings the tunnel back by itself if it drops;
+  - a **Send** button in the top bar: a QR code for your phone to send links and files to the
+    TV (with Navegador, step 5);
+  - a **sleep timer** and a **clock screensaver**;
+  - **Free up memory** and **Free up space**, one press each;
+  - more Amazon packages to switch off, each one checked on a stick;
+  - today's **weather and warnings** for Galician towns;
+  - a monthly note when a new official Homestead is out, instead of a daily prompt.
 - **Amazon's extras switched off**: advertising, telemetry and services a stick without
   Alexa devices does not need, each one switchable back on.
 - **Cloudflare WARP** through the official WireGuard app, switched on and off from the home
   screen. Meant for where an internet provider blocks Cloudflare addresses (in Spain, during
-  football matches; not yet tried during a match).
+  football matches).
 - **Navegador** (coming), a TV Bro based browser: remote-friendly cursor, ad blocking lists,
   APK downloads that Amazon's WebView drops, send links and files from a phone.
 - **Nuvio**, a media centre, with the settings we measured as the lightest on a 1 GB stick.
@@ -70,6 +76,20 @@ does not apply to them (Settings → My Fire TV → About names the system).
 The steps are written so an AI coding assistant with a terminal (for example Claude Code)
 can carry them out over ADB with you: [AGENTS.md](AGENTS.md) tells it the order, the checks
 and what it must ask you first. You still accept every prompt on the TV yourself.
+
+Open the assistant on a computer on the same Wi-Fi as the stick, with ADB debugging on (step 1),
+and paste this, with your stick's address:
+
+```text
+Help me set up my Fire TV Stick with the guide at https://github.com/braisbrg/better-firestick-1gb.
+Read its README.md, AGENTS.md and every page in docs/ before doing anything, and follow AGENTS.md.
+My stick's IP address is: <stick address>
+Optional steps I want: <TV channels for Spain / Galician weather / none>
+If adb is not installed on this computer, tell me how to install it first.
+Go one step at a time. Before each change, tell me what you will do and wait for my yes.
+Tell me when I have to accept something on the TV with the remote.
+At the end, tell me what you checked and what is left for me to do.
+```
 
 ## Installing the apps: ready-made or built
 

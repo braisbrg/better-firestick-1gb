@@ -7,12 +7,16 @@ aplicaciones y entradas, sin filas de publicidad ni tráileres. También se qued
 Inicio, algo que Fire OS no permite normalmente. Usamos [nuestra copia](https://github.com/braisbrg/Homestead),
 que añade lo que necesita esta guía:
 
-- el **interruptor de WARP** del paso 4;
-- un **temporizador de suspensión** y un **salvapantallas de reloj**;
+- el **interruptor de WARP** del paso 4, que además pide a WireGuard que vuelva a levantar el
+  túnel si lo encuentra caído estando activado;
+- un **temporizador de suspensión** en la barra de arriba (de 15 a 120 minutos, con un aviso un
+  minuto antes) y un **salvapantallas de reloj** sobre el propio fondo de la pantalla de inicio;
 - **Liberar memoria** y **Liberar espacio** en Estado del televisor;
 - más paquetes de Amazon en Apps innecesarias (paso 3), cada uno comprobado;
 - un botón **Enviar** para el navegador del paso 5;
-- el tiempo y avisos para concellos gallegos (paso 8).
+- el tiempo y avisos para concellos gallegos (paso 8);
+- un aviso una vez al mes cuando sale un Homestead oficial nuevo, en vez del aviso diario de
+  actualización (esta copia no puede instalar las versiones oficiales encima de sí misma).
 
 Si no necesitas nada de eso, el Homestead oficial está bien y tiene sus propias versiones.
 
