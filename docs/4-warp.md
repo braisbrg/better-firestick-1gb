@@ -90,10 +90,11 @@ In a browser on the stick (Amazon's Silk is there unless you switched it off in 
   10 seconds apart), Homestead turns WARP off so the TV is not left offline. Traffic then goes
   out directly.
 
-## Ad-blocking DNS alongside
+## Ad-blocking DNS (recommended, with or without WARP)
 
-We also set AdGuard's DNS as the stick's private DNS. Fire OS 7 has no screen for it, so from
-the computer:
+We set AdGuard's DNS as the stick's private DNS, and recommend it even if you skip WARP: it
+blocks advertising and tracking addresses for every app. Fire OS 7 has no screen for it, so
+from the computer:
 
 ```sh
 adb shell settings put global private_dns_mode hostname
@@ -102,6 +103,10 @@ adb shell settings put global private_dns_specifier dns.adguard-dns.com
 
 With WARP on, an advertising address (`doubleclick.net`) still resolved to `127.0.0.1` on our
 stick, so the two work together. It does not stop the ads inside Prime Video.
+
+Android then uses only that server for names: if it cannot be reached, apps stop finding
+their servers until it is back or private DNS is switched off (below). If an app stops loading,
+look here first.
 
 ## Undo
 

@@ -94,10 +94,11 @@ significa que el tráfico pasa por WARP.
   (dos comprobaciones separadas por 10 segundos), Homestead apaga WARP para que el televisor no
   se quede sin conexión. Entonces el tráfico sale directamente.
 
-## DNS con bloqueo de anuncios al mismo tiempo
+## DNS con bloqueo de anuncios (recomendado, con o sin WARP)
 
-También pusimos el DNS de AdGuard como DNS privado del stick. Fire OS 7 no tiene pantalla para
-ello, así que desde el ordenador:
+Pusimos el DNS de AdGuard como DNS privado del stick, y lo recomendamos aunque te saltes WARP:
+bloquea direcciones de publicidad y rastreo para todas las aplicaciones. Fire OS 7 no tiene
+pantalla para ello, así que desde el ordenador:
 
 ```sh
 adb shell settings put global private_dns_mode hostname
@@ -107,6 +108,10 @@ adb shell settings put global private_dns_specifier dns.adguard-dns.com
 Con WARP activado, una dirección de publicidad (`doubleclick.net`) seguía resolviendo a
 `127.0.0.1` en nuestro stick, así que las dos cosas funcionan juntas. No elimina los anuncios de
 dentro de Prime Video.
+
+Android pasa a usar solo ese servidor para los nombres: si no lo alcanza, las aplicaciones dejan
+de encontrar sus servidores hasta que vuelva o se desactive el DNS privado (abajo). Si una
+aplicación deja de cargar, mira aquí primero.
 
 ## Deshacer
 

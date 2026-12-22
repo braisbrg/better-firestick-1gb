@@ -31,6 +31,8 @@ Spanish). Follow the steps in order and do one step at a time.
   `adb connect` fails or the stick shows no prompt, walk the person through step 1.
 - **Ask which parts they want.** Steps 2 and 3 are the base. WARP (step 4) is for where a
   provider blocks Cloudflare; Nuvio, channels and weather are each optional.
+- **AdGuard DNS** (end of step 4) is part of the default plan, also for someone who skips
+  WARP: propose it with the others and leave it out only if the person says no.
 - **Step 5 is not published yet.** Say so, and offer what the page offers until then (TV Bro
   or Silk), with its caveats: TV Bro's 3.2.1 release was not tried.
 - **Downloads** only from the pages the guide links: Homestead's releases, WireGuard's site,
