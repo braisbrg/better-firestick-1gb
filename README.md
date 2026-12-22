@@ -77,6 +77,11 @@ The steps are written so an AI coding assistant with a terminal (for example Cla
 can carry them out over ADB with you: [AGENTS.md](AGENTS.md) tells it the order, the checks
 and what it must ask you first. You still accept every prompt on the TV yourself.
 
+It goes quickest with an assistant that runs its commands on your own computer, such as
+Claude Code: it reaches the stick over your Wi-Fi. A chat assistant whose commands run on
+another machine may not reach it; then it gives you each command to run and reads what you
+paste back, which also works, only slower.
+
 Open the assistant on a computer on the same Wi-Fi as the stick, with ADB debugging on (step 1),
 and paste this, with your stick's address:
 

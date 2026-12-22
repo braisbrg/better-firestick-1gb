@@ -84,6 +84,11 @@ Los pasos están escritos para que un asistente de programación con IA que teng
 orden, las comprobaciones y qué debe preguntarte antes. Cada aviso del televisor lo sigues
 aceptando tú.
 
+Va más rápido con un asistente que ejecuta sus comandos en tu propio ordenador, como Claude
+Code: llega al stick por tu Wi-Fi. Un asistente de chat cuyos comandos se ejecutan en otra
+máquina puede no llegar; entonces te da cada comando para que lo ejecutes tú y lee lo que le
+pegas, que también sirve, solo que más despacio.
+
 Abre el asistente en un ordenador conectado a la misma Wi-Fi que el stick, con la depuración ADB
 activada (paso 1), y pega esto con la dirección de tu stick:
 

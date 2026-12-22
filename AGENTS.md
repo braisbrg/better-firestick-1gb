@@ -45,6 +45,10 @@ Spanish). Follow the steps in order and do one step at a time.
 
 ## How to work with the stick
 
+- **If your commands run on a machine that cannot reach the stick** (a chat's sandbox, a cloud
+  machine), say so, then give the person one command at a time to run on their computer and
+  read what they paste back. Never ask them to paste a WARP file or `wgcf-account.toml`.
+
 - `adb connect <address>:5555`, then `adb devices` must show `device`.
 - **The connection drops often.** Run `adb connect` again before each command or batch. It
   dropped when uninstalling WireGuard took the tunnel down, and right after private DNS and
