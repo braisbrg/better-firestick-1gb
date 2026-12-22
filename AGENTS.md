@@ -66,6 +66,14 @@ Spanish). Follow the steps in order and do one step at a time.
 
 ## How to work with the stick
 
+- **Open apps with `am start`**: `adb shell am start -n com.homestead.launcher/.MainActivity`,
+  or `adb shell monkey -p <package> -c android.intent.category.LEANBACK_LAUNCHER 1`. Plain
+  `monkey -p <package> 1` looks for a phone launcher entry, which TV apps such as Homestead do
+  not have.
+- **Homestead's first-run setup can already do part of step 3** (its cleanup page offers to
+  switch off the safe list). Expect the person to go through all its pages; afterwards, check
+  `pm list packages -d` rather than assume step 3 is untouched.
+
 - **If your commands run on a machine that cannot reach the stick** (a chat's sandbox, a cloud
   machine), say so, then give the person one command at a time to run on their computer and
   read what they paste back. Never ask them to paste a WARP file or `wgcf-account.toml`.

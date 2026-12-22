@@ -10,7 +10,9 @@ switched back on from the same page.
 ## What we did
 
 1. **Switch off everything marked safe.** Entries marked *safe* have no visible effect on a
-   stick used for apps and video.
+   stick used for apps and video. If you pressed **Switch off the safe list** in Homestead's
+   setup (step 2), this is done. Some stay on: Fire OS protects them, and the page says how
+   many.
 2. Entries marked **caution** one by one, reading the note beside each:
    - **Alexa**: switch the group off only if you never use the voice button. Without it there
      is no voice search, no voice timers, and the microphone button does nothing.

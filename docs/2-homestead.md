@@ -34,10 +34,23 @@ An official Homestead already on the stick has another signature: open its Deblo
 
 ## Set it up
 
-Open Homestead from Amazon's app row. The first-run setup turns on the Home button through
-the on-device tunnel: accept Android's VPN prompt and the ADB key prompt (tick **Always
-allow**). In both prompts, press Down to reach OK. The full explanation, and the commands to
-do it from a computer instead, are in
+Open Homestead from Amazon's app row (from a computer:
+`adb shell am start -n com.homestead.launcher/.MainActivity`). Its first-run setup has these
+pages, in this order:
+
+1. **What should we set up?** Choose **Replace the home screen** and **Clean up my TV**.
+   Leave **Simple mode** off: it is for a TV set up for someone else, hides Settings, and
+   switches the safe list off at once.
+2. **Turn on ADB debugging**, only if it is still off (step 1).
+3. **Turn on the home screen**: press **Set it up**. Two prompts follow: Android's VPN notice
+   (Homestead's own tunnel to the TV, not WARP) and the TV's ADB key prompt, where you tick
+   **Always allow**. In both, press Down to reach OK.
+4. **Let the app clean up your TV**: when it says it is ready, **Switch off the safe list**
+   is the first part of [step 3](3-debloat.md). Press it here, or leave it for step 3; either
+   way Homestead remembers what it switched off.
+5. **Choose a design** (we use Dock) and **Choose a background**.
+
+The full explanation, and the commands to do it from a computer instead, are in
 [Setup](https://github.com/braisbrg/Homestead#setup).
 
 Then press Home. On our sticks Homestead was on screen 188 to 260 ms after Home, and 0.6 to 1

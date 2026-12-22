@@ -10,7 +10,9 @@ borran datos y cada uno se puede volver a activar desde la misma página.
 ## Lo que hicimos
 
 1. **Desactivar todos los marcados como seguros.** Las entradas marcadas como *seguras* no
-   tienen ningún efecto visible en un stick que se usa para aplicaciones y vídeo.
+   tienen ningún efecto visible en un stick que se usa para aplicaciones y vídeo. Si pulsaste
+   **Desactivar la lista segura** en la configuración de Homestead (paso 2), ya está hecho.
+   Algunas siguen activas: Fire OS las protege, y la página dice cuántas.
 2. Las entradas marcadas con **precaución**, una a una, leyendo la nota de cada una:
    - **Alexa**: desactiva el grupo solo si nunca usas el botón de voz. Sin él no hay búsqueda
      por voz ni temporizadores por voz, y el botón del micrófono no hace nada.

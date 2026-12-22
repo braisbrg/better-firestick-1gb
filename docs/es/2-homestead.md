@@ -35,11 +35,24 @@ instala el nuestro.
 
 ## Configurarlo
 
-Abre Homestead desde la fila de aplicaciones de Amazon. La configuración del primer arranque
-activa el botón Inicio mediante el túnel del propio dispositivo: acepta el aviso de VPN de
-Android y el aviso de la clave ADB (marca **Always allow**, permitir siempre). En los dos
-avisos, pulsa Abajo para llegar a OK. La explicación completa, y los comandos para hacerlo desde
-un ordenador, están en [Setup](https://github.com/braisbrg/Homestead#setup).
+Abre Homestead desde la fila de aplicaciones de Amazon (desde un ordenador:
+`adb shell am start -n com.homestead.launcher/.MainActivity`). Su configuración del primer
+arranque tiene estas páginas, en este orden:
+
+1. **¿Qué quieres configurar?** Elige **Sustituir la pantalla de inicio** y **Limpiar mi
+   televisor**. Deja apagado el **Modo sencillo**: es para una tele configurada para otra
+   persona, oculta los Ajustes y desactiva la lista segura de golpe.
+2. **Activar la depuración ADB**, solo si aún está apagada (paso 1).
+3. **Activar la pantalla de inicio**: pulsa **Configurar**. Salen dos avisos: el de VPN de
+   Android (el túnel propio de Homestead hacia la tele, no WARP) y el de la clave ADB de la
+   tele, donde marcas **Permitir siempre**. En los dos, pulsa Abajo para llegar a OK.
+4. **Permitir que la app limpie tu televisor**: cuando diga que está listo, **Desactivar la
+   lista segura** es la primera parte del [paso 3](3-desactivar.md). Púlsalo aquí o déjalo para
+   el paso 3; de las dos formas Homestead recuerda lo que ha desactivado.
+5. **Elige un diseño** (nosotros usamos Dock) y **Elige un fondo**.
+
+La explicación completa, y los comandos para hacerlo desde un ordenador, están en
+[Setup](https://github.com/braisbrg/Homestead#setup).
 
 Después pulsa Inicio. En nuestros sticks, Homestead estaba en pantalla entre 188 y 260 ms
 después de pulsar Inicio, y entre 0,6 y 1 segundo durante los dos primeros minutos tras un
