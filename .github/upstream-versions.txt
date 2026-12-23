@@ -1,0 +1,9 @@
+# The upstream versions this guide and its forks are on.
+# After updating to a new version, change its line here: the weekly check
+# (.github/workflows/upstream-check.yml) compares these with the newest stable ones.
+# Format: <source> <version>
+Sarg338/Homestead v2.13.0
+truefedex/tv-bro v3.2.1
+NuvioMedia/NuvioTV 1.1.1
+ViRb3/wgcf v2.3.1
+wireguard-android 1.0.20260315
